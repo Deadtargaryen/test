@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneDrive Realty | Home</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('background.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+      color: #fff;
+    }
+
+    header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+header h1 {
+  font-size: 26px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+nav {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 25px;
+  justify-content: flex-end;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  color: #00b894;
+}
+
+    .main-container {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .circle {
+      position: relative;
+      width: 550px;
+      height: 550px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 50px rgba(0,0,0,0.2);
+    }
+
+    .link-btn {
+      position: absolute;
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .link-btn:hover {
+      transform: scale(1.05);
+      filter: brightness(1.2);
+    }
+
+    /* Positioning and Colors for each link */
+    .why { top: -80px; background: #0077ff; }
+    .list { top: 80px; right: -200px; background: #00b894; }
+    .halal { bottom: -80px; background: #ff7675; }
+    .agent { top: 80px; left: -200px; background: #6c5ce7; }
+    .build { bottom: 80px; left: -180px; background: #fdcb6e; }
+    .property { bottom: 80px; right: -180px; background: #00cec9; }
+
+    .center-logo {
+      text-align: center;
+      color: black;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Featured section */
+    .featured-section {
+      background: rgba(0,0,0,0.6);
+      padding: 80px 100px;
+      text-align: center;
+    }
+
+    .featured-section h2 {
+      font-size: 32px;
+      margin-bottom: 50px;
+      color: #fff;
+    }
+
+    .property-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      justify-items: center;
+    }
+
+    .property-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .property-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .property-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .property-info {
+      padding: 20px;
+      text-align: left;
+    }
+
+    .property-info h3 {
+      font-size: 20px;
+      margin: 0 0 10px;
+    }
+
+    .property-info p {
+      font-size: 14px;
+      color: #ddd;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.7);
+      padding: 30px 60px;
+      text-align: center;
+      color: #ccc;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>OneDrive Realty</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Listings</a>
+      <a href="#">Agents</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="main-container">
+    <div class="circle">
+      <div class="center-logo">OneDrive Realty</div>
+
+      <a href="#" class="link-btn why">Why OneDrive Realty</a>
+      <a href="#" class="link-btn list">List Your Property</a>
+      <a href="#" class="link-btn halal">Halal Funding</a>
+      <a href="#" class="link-btn agent">Agent 100% Commission</a>
+      <a href="#" class="link-btn build">Build 2 Suit</a>
+      <a href="#" class="link-btn property">Property Management</a>
+    </div>
+  </div>
+
+  <section class="featured-section">
+    <h2>Featured Properties</h2>
+    <div class="property-grid">
+      <div class="property-card">
+        <img src="house1.jpg" alt="Property 1">
+        <div class="property-info">
+          <h3>Luxury Beach Villa</h3>
+          <p>3 Bed | 2 Bath | Ocean View</p>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="house2.jpg" alt="Property 2">
+        <div class="property-info">
+          <h3>Modern City Apartment</h3>
+          <p>2 Bed | 1 Bath | Downtown</p>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="house3.jpg" alt="Property 3">
+        <div class="property-info">
+          <h3>Suburban Family Home</h3>
+          <p>4 Bed | 3 Bath | Quiet Area</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 OneDrive Realty. All Rights Reserved.
+  </footer>
+</body>
+</html>
